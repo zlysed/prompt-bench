@@ -1,0 +1,13 @@
+{
+  "models": [
+    {"name": "llama3.2", "model": "llama3.2", "base_url": "http://localhost:11434/v1"},
+    {"name": "qwen2.5", "model": "qwen2.5", "base_url": "http://localhost:11434/v1"}
+  ],
+  "tasks": [
+    {"id": "math", "prompt": "What is 17 * 24? Reply with the number only.", "check": "equals", "expected": "408"},
+    {"id": "logic", "prompt": "All bloops are razzies and all razzies are lazzies. Are all bloops lazzies? Reply yes or no.", "check": "equals", "expected": "yes"},
+    {"id": "letters", "prompt": "How many times does the letter r appear in 'strawberry'? Reply with the number only.", "check": "equals", "expected": "3"},
+    {"id": "german", "prompt": "Translate to German: 'The cat is sleeping.' Reply with the translation only.", "check": "contains", "expected": "Katze schläft"},
+    {"id": "json", "prompt": "Return only a JSON object with the key \"city\" set to \"Berlin\". No markdown.", "check": "regex", "expected": "^\\{\\s*\"city\"\\s*:\\s*\"Berlin\"\\s*\\}$"}
+  ]
+}
